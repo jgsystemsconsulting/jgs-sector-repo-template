@@ -1,12 +1,12 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 (see LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 <h1 align="center">__REPO_NAME__</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT%20(tooling)-blue" alt="License: MIT (tooling)">
+  <img src="https://img.shields.io/badge/license-MPL--2.0%20(tooling)-blue" alt="License: MPL-2.0 (tooling)">
   <img src="https://img.shields.io/badge/version-0.1.0-green" alt="Version 0.1.0">
   <img src="https://img.shields.io/badge/type-template-orange" alt="Template repository">
 </p>
@@ -17,7 +17,7 @@ SPDX-License-Identifier: MIT
   (Minted repos: replace this section with your catalogue introduction.)</strong>
 </p>
 
-**Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (tooling); pack content under each source's own licence (see [NOTICE](NOTICE)).**
+**Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 (tooling); pack content under each source's own licence (see [NOTICE](NOTICE)).**
 
 ---
 
@@ -66,7 +66,7 @@ python install.py --dry-run
 
 ## What the template carries
 
-- **Legal root:** [LICENSE](LICENSE) (MIT, tooling and scaffolding only),
+- **Legal root:** [LICENSE](LICENSE) (MPL-2.0, tooling and scaffolding only),
   [NOTICE](NOTICE), [COPYRIGHT](COPYRIGHT), [SECURITY.md](SECURITY.md),
   [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [CONTRIBUTING.md](CONTRIBUTING.md),
   [CITATION.cff](CITATION.cff).
@@ -117,8 +117,8 @@ minted output, then asserts zero token residue. Exits 0 with `SMOKE PROOF PASS`.
 
 Two separable layers:
 
-- **Tooling and scaffolding:** [MIT](LICENSE) (JG Systems Consulting Ltd.).
+- **Tooling and scaffolding:** [MPL-2.0](LICENSE) (JG Systems Consulting Ltd.).
 - **Pack content:** each pack carries its source's own licence, declared in
-  `packs/<slug>/LICENSE` and `packs/<slug>/PACK.yaml`, independent of the repo's MIT
+  `packs/<slug>/LICENSE` and `packs/<slug>/PACK.yaml`, independent of the repo's MPL-2.0
   licence. Attributions live in [NOTICE](NOTICE); the model is set out in
   [docs/LICENSING.md](docs/LICENSING.md).

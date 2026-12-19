@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """
 install.py — install the __REPO_NAME__ catalogue into a coding agent.
 
